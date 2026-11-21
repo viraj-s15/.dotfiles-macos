@@ -137,6 +137,9 @@ case $@ in
 "Handy" | "VoiceInk")
   icon_result=":voice_memos:"
   ;;
+"Herdr")
+  icon_result=":herdr:"
+  ;;
 "iMovie")
   icon_result=":quicktime:"
   ;;

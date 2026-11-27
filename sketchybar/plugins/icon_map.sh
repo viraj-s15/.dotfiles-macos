@@ -578,7 +578,7 @@ case $@ in
 "Aside")
   icon_result=":aside:"
   ;;
-"Rex Beta")
+"Rex" | "Rex Beta")
   icon_result=":rex:"
   ;;
 "Yab")

@@ -584,6 +584,9 @@ case $@ in
 "Yab")
   icon_result=":min_browser:"
   ;;
+"Kiro")
+  icon_result=":kiro:"
+  ;;
 *)
   icon_result=":default:"
   ;;

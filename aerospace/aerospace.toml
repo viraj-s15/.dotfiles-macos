@@ -209,6 +209,13 @@ alt-shift-r = 'flatten-workspace-tree'
 alt-shift-space = 'layout floating tiling'
 alt-slash = 'layout tiles horizontal vertical'
 
+# Wine windows have no title-bar buttons, so AeroSpace treats them as popups that
+# no rule can manage, and their focus grabs fight AeroSpace. Pause it for Wine games.
+alt-shift-g = 'enable toggle'
+
+# Hide SketchyBar for full-screen games. This binding does not work while AeroSpace is off.
+alt-shift-b = 'exec-and-forget /opt/homebrew/bin/sketchybar --bar hidden=toggle'
+
 # Resize mode: Alt-R, then H/J/K/L; Enter or Esc exits.
 alt-r = 'mode resize'
 

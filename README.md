@@ -30,3 +30,4 @@ Catppuccin SketchyBar islands, ten AeroSpace workspaces, a small Fastfetch setup
 - Grant **Accessibility** access to AeroSpace and SketchyBar in **System Settings → Privacy & Security → Accessibility**.
 - Hide the stock menu bar in **System Settings → Control Center → Automatically hide and show the menu bar → Always**.
 - Keep **Displays have separate Spaces** enabled in **System Settings → Desktop & Dock**.
+- If SketchyBar stops animating after a `brew upgrade`, run `brew services restart strayer/tap/sketchybar`, because the old process keeps running from the deleted binary and macOS then blocks its plugin scripts.

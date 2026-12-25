@@ -587,6 +587,9 @@ case $@ in
 "Kiro")
   icon_result=":kiro:"
   ;;
+"Zeron")
+  icon_result=":zeron:"
+  ;;
 *)
   icon_result=":default:"
   ;;
